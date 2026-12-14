@@ -1,0 +1,33 @@
+quantity,stage_id,term,mean_degC_day,definition
+actual,pre_event,TENDENCY,0.0639517265217,TENDENCY
+actual,pre_event,QFLUX,0.050561218299,QFLUX
+actual,pre_event,QSRF_minus_Qz,0.0883168656143,QSRF_minus_Qz
+actual,pre_event,QLRF,-0.0157746181818,QLRF
+actual,pre_event,QLHF,-0.0213549034053,QLHF
+actual,pre_event,QSHF,-0.000626125728163,QSHF
+actual,pre_event,HADV,0.0135987470153,HADV
+actual,pre_event,RES_star,-0.000187843945447,COV + HDIF + VDIF + ENT + RES
+actual,event,TENDENCY,0.0882027779143,TENDENCY
+actual,event,QFLUX,0.123953501217,QFLUX
+actual,event,QSRF_minus_Qz,0.293626214275,QSRF_minus_Qz
+actual,event,QLRF,-0.0603677460091,QLRF
+actual,event,QLHF,-0.104962067267,QLHF
+actual,event,QSHF,-0.00434289978312,QSHF
+actual,event,HADV,0.0107088166427,HADV
+actual,event,RES_star,-0.0464398026209,COV + HDIF + VDIF + ENT + RES
+anomaly,pre_event,TENDENCY,0.00771236592988,TENDENCY
+anomaly,pre_event,QFLUX,0.00841097472729,QFLUX
+anomaly,pre_event,QSRF_minus_Qz,-9.92929364996e-05,QSRF_minus_Qz
+anomaly,pre_event,QLRF,0.00242733897243,QLRF
+anomaly,pre_event,QLHF,0.0034129657955,QLHF
+anomaly,pre_event,QSHF,0.00266996289585,QSHF
+anomaly,pre_event,HADV,-0.00280726847101,HADV
+anomaly,pre_event,RES_star,0.00214283080235,COV + HDIF + VDIF + ENT + RES
+anomaly,event,TENDENCY,-0.00167263979439,TENDENCY
+anomaly,event,QFLUX,0.000892009979361,QFLUX
+anomaly,event,QSRF_minus_Qz,0.0377373478159,QSRF_minus_Qz
+anomaly,event,QLRF,-0.0105466732554,QLRF
+anomaly,event,QLHF,-0.0245378848741,QLHF
+anomaly,event,QSHF,-0.00176077970701,QSHF
+anomaly,event,HADV,-0.00690984133877,HADV
+anomaly,event,RES_star,0.00435057606895,COV + HDIF + VDIF + ENT + RES

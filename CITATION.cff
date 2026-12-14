@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this software when using it."
+type: software
+title: "Code and processed data for the 2025 marine heatwave in the Kuroshio–Oyashio Extension region"
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: "Shao"
+    given-names: "Yabo"
+  - family-names: "Song"
+    given-names: "Zhenya"
+  - family-names: "Shu"
+    given-names: "Qi"
+  - family-names: "Kuang"
+    given-names: "Zhiyuan"
+  - family-names: "Pan"
+    given-names: "Rongrong"
+  - family-names: "Zheng"
+    given-names: "Xiongbo"
+  - family-names: "He"
+    given-names: "Yan"

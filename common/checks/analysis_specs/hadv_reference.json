@@ -1,0 +1,13 @@
+{
+  "region_results": {
+    "high_value": {
+      "cumulative_C": 0.5968516711402045
+    },
+    "non_high_value": {
+      "cumulative_C": -0.4368456890507797
+    },
+    "whole_region": {
+      "cumulative_C": -0.2401548047262488
+    }
+  }
+}

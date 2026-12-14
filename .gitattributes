@@ -1,0 +1,5 @@
+# Preserve exact source and data bytes across platforms for the SHA-256 manifests.
+* -text
+*.png binary
+*.pdf binary
+*.nc binary

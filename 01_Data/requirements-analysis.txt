@@ -1,0 +1,3 @@
+-r ../requirements.txt
+gsw==3.6.20
+eccodes==2.50.1

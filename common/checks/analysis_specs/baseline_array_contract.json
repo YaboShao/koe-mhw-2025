@@ -1,0 +1,100 @@
+{
+  "rebuilt_NP_threshold1994_2023_hobday11_smooth31.nc": {
+    "file_sha256": "4a2760a347f18220fe7332059b2ed02056549f330eb2bf5a9682799efb1ee9af",
+    "variables": {
+      "doy": {
+        "dims": [
+          "doy"
+        ],
+        "shape": [
+          365
+        ],
+        "dtype": "int16",
+        "sha256": "8ab4c8766a6ca4a097e974edd7d81a41d4756466ac60de1cc77a885cd5b6535c"
+      },
+      "lat": {
+        "dims": [
+          "lat"
+        ],
+        "shape": [
+          180
+        ],
+        "dtype": "float32",
+        "sha256": "542da255b820045490a9ad65ccd351543d94c8a3c4dd73d26b2fe16a151297af"
+      },
+      "lon": {
+        "dims": [
+          "lon"
+        ],
+        "shape": [
+          480
+        ],
+        "dtype": "float32",
+        "sha256": "892d47063814f2dfa2799946317fbf6e19d754ffb634a9c68fde4f5508c610c5"
+      },
+      "threshold": {
+        "dims": [
+          "doy",
+          "lat",
+          "lon"
+        ],
+        "shape": [
+          365,
+          180,
+          480
+        ],
+        "dtype": "float32",
+        "sha256": "2296195b794170c750125e9890a2f10d49d8cb117dd4bfe1cd5bd356bce32abb"
+      }
+    }
+  },
+  "rebuilt_NP_climatology1994_2023_hobday11_smooth31.nc": {
+    "file_sha256": "550033f3af9a98dfa42d2e3ed9b2253eed41a5258c113ddce3a4a8092b660e61",
+    "variables": {
+      "climatology": {
+        "dims": [
+          "doy",
+          "lat",
+          "lon"
+        ],
+        "shape": [
+          365,
+          180,
+          480
+        ],
+        "dtype": "float32",
+        "sha256": "6d1a8d4408e751074dcade6e65fec264bf2bcd58e11d9f5e57d278936f48b307"
+      },
+      "doy": {
+        "dims": [
+          "doy"
+        ],
+        "shape": [
+          365
+        ],
+        "dtype": "int16",
+        "sha256": "8ab4c8766a6ca4a097e974edd7d81a41d4756466ac60de1cc77a885cd5b6535c"
+      },
+      "lat": {
+        "dims": [
+          "lat"
+        ],
+        "shape": [
+          180
+        ],
+        "dtype": "float32",
+        "sha256": "542da255b820045490a9ad65ccd351543d94c8a3c4dd73d26b2fe16a151297af"
+      },
+      "lon": {
+        "dims": [
+          "lon"
+        ],
+        "shape": [
+          480
+        ],
+        "dtype": "float32",
+        "sha256": "892d47063814f2dfa2799946317fbf6e19d754ffb634a9c68fde4f5508c610c5"
+      }
+    }
+  }
+}
